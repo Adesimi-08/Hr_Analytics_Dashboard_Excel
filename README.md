@@ -1,12 +1,13 @@
+
 # HR Analytics Dashboard | Excel
 
 ## Project Overview
 
-An interactive Excel HR analytics dashboard developed to explore workforce demographics, employee distribution, income, attrition, job roles, departments, work-life balance, and other employee-related trends.
+An interactive Excel HR Analytics Dashboard developed to explore workforce demographics, employee distribution, income, attrition, job roles, departments, work-life balance and other employee-related trends.
 
 ## Project Objective
 
-The objective of this project is to transform raw HR data into an interactive dashboard that provides clear insights into workforce patterns and supports data-driven HR decision-making.
+The objective of this project is to transform raw HR data into an interactive dashboard that provides meaningful workforce insights and supports data-driven HR decision-making.
 
 ## Key Questions
 
@@ -31,13 +32,13 @@ The objective of this project is to transform raw HR data into an interactive da
 
 ## Dashboard Features
 
-The dashboard provides an overview of:
+The dashboard provides insights into:
 
 - Employee demographics
-- Department distribution
+- Departmental distribution
 - Job roles
 - Income analysis
-- Attrition
+- Employee attrition
 - Work-life balance
 - Business travel
 - Employee trends
@@ -48,28 +49,40 @@ The dashboard provides an overview of:
 
 ## Key Insights
 
-### Workforce Composition
-- The organisation has 1,473 employees, with males (884) representing a larger proportion of the workforce than females (589).
+### 1. Workforce Composition
+
+- The organisation has 1,473 employees.
+- Male employees (884) represent a larger proportion of the workforce than female employees (589).
 - Married employees form the largest marital-status group (675), followed by single employees (471) and divorced employees (327).
 
-### Departmental Distribution
-- Life Sciences has the largest employee population with 606 employees, followed by Medical with 466 employees.
+### 2. Departmental Distribution
+
+- Life Sciences has the largest employee population, with 606 employees.
+- Medical follows with 466 employees.
 - Human Resources has the smallest workforce among the departments shown, with 27 employees.
 
-### Employee Attrition
-- 237 employees are classified as having left the organisation, representing an attrition rate of approximately 16.1%.
+### 3. Employee Attrition
 
-### Overtime
-- Research & Development accounts for the largest share of recorded overtime at 66%, compared with 30% for Sales and 4% for Human Resources.
-- The concentration of overtime in Research & Development suggests an area for HR to investigate workload, employee wellbeing and potential retention risks.
+- 237 employees are classified as having left the organisation.
+- This represents an attrition rate of approximately 16.1%.
 
-### Work-Life Balance & Satisfaction
-- Research & Development records higher values for both relational satisfaction and work-life balance than Human Resources and Sales in the displayed analysis.
-- These differences could be explored further to understand the workplace factors influencing employee experience.
+### 4. Overtime
 
-### Employee Travel
-- Employee travel patterns vary across departments, with Research & Development showing a notably higher level of frequent travel.
-- Further analysis could examine whether frequent business travel is associated with work-life balance or employee attrition.
+- Research & Development accounts for the largest share of recorded overtime at 66%.
+- Sales accounts for 30%, while Human Resources accounts for 4%.
+- This concentration suggests an area for HR to investigate workload distribution, employee wellbeing and potential retention risks.
+
+### 5. Work-Life Balance & Satisfaction
+
+Research & Development records higher values for both relational satisfaction and work-life balance than Human Resources and Sales in the displayed analysis.
+
+These differences could be explored further to understand workplace factors influencing employee experience.
+
+### 6. Employee Travel
+
+Employee travel patterns vary across departments, with Research & Development showing a notably higher level of frequent travel.
+
+Further analysis could examine whether frequent business travel is associated with work-life balance or employee attrition.
 
 ## Skills Demonstrated
 
@@ -82,8 +95,17 @@ The dashboard provides an overview of:
 - Insight generation
 - Data storytelling
 
-## Project Type
+## Project Information
 
-**Data Analytics Portfolio Project**
+**Project Type:** Data Analytics Portfolio Project
 
 **Focus:** HR Analytics & Workforce Insights
+
+**Tool:** Microsoft Excel
+
+**Author:** Similoluwa Adewusi
+
+## Connect With Me
+
+- [LinkedIn](https://www.linkedin.com/in/similoluwa-adewusi-6312ba24a/)
+- [GitHub Profile](https://github.com/Adesimi-08)
